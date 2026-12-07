@@ -18,6 +18,8 @@ jobs:
       - name: Run Plugin Check
         uses: wordpress/plugin-check-action@1d255c96b363ed3f29bd6af322a3394229032d42
         with:
+          # Der Repo-Name (localhours) weicht vom Plugin-Slug ab.
+          slug: localhours-business-hours-local-seo-schema
           exclude-directories: |
             .wordpress-org
             vendor
