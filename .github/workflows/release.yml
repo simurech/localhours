@@ -20,7 +20,7 @@ jobs:
       - name: Version aus Plugin-Header lesen
         id: version
         run: |
-          VERSION=$(grep -m1 '^ \* Version:' opening-hours-holidays.php | sed 's/.*Version: *//')
+          VERSION=$(grep -m1 '^ \* Version:' localhours-business-hours-local-seo-schema.php | sed 's/.*Version: *//')
           echo "version=$VERSION" >> $GITHUB_OUTPUT
           echo "tag=v$VERSION" >> $GITHUB_OUTPUT
 
@@ -36,7 +36,7 @@ jobs:
       - name: Plugin-ZIP bauen
         if: steps.tag_check.outputs.exists == 'false'
         run: |
-          SLUG=opening-hours-holidays
+          SLUG=localhours-business-hours-local-seo-schema
           mkdir -p "build/$SLUG"
           rsync -a --exclude-from='.distignore' ./ "build/$SLUG/"
           (cd build && zip -r "../$SLUG-${{ steps.version.outputs.version }}.zip" "$SLUG")
@@ -47,6 +47,6 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh release create "${{ steps.version.outputs.tag }}" \
-            "opening-hours-holidays-${{ steps.version.outputs.version }}.zip" \
+            "localhours-business-hours-local-seo-schema-${{ steps.version.outputs.version }}.zip" \
             --title "${{ steps.version.outputs.tag }}" \
             --latest

@@ -13,7 +13,7 @@ if (!defined('ABSPATH')) {
 function ohhol_register_block(): void {
     ohhol_register_assets();
     register_block_type(OHHOL_PATH . 'blocks/opening-hours');
-    wp_set_script_translations('ohhol-opening-hours-editor-script', 'opening-hours-holidays', OHHOL_PATH . 'languages');
+    wp_set_script_translations('ohhol-opening-hours-editor-script', 'localhours-business-hours-local-seo-schema', OHHOL_PATH . 'languages');
 }
 add_action('init', 'ohhol_register_block');
 

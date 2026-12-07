@@ -12,29 +12,29 @@ if (!defined('ABSPATH')) {
  */
 function ohhol_get_schema_types(): array {
     return [
-        'LocalBusiness'            => __('Local business (generic)', 'opening-hours-holidays'),
-        'Store'                    => __('Store / shop', 'opening-hours-holidays'),
-        'Restaurant'               => __('Restaurant', 'opening-hours-holidays'),
-        'CafeOrCoffeeShop'         => __('Café', 'opening-hours-holidays'),
-        'Bakery'                   => __('Bakery', 'opening-hours-holidays'),
-        'BarOrPub'                 => __('Bar / pub', 'opening-hours-holidays'),
-        'FoodEstablishment'        => __('Food establishment (other)', 'opening-hours-holidays'),
-        'HairSalon'                => __('Hair salon', 'opening-hours-holidays'),
-        'BeautySalon'              => __('Beauty salon', 'opening-hours-holidays'),
-        'HealthAndBeautyBusiness'  => __('Health & beauty business', 'opening-hours-holidays'),
-        'MedicalBusiness'          => __('Medical practice', 'opening-hours-holidays'),
-        'Dentist'                  => __('Dentist', 'opening-hours-holidays'),
-        'Pharmacy'                 => __('Pharmacy', 'opening-hours-holidays'),
-        'AutoRepair'               => __('Car repair / garage', 'opening-hours-holidays'),
-        'HomeAndConstructionBusiness' => __('Trades & construction', 'opening-hours-holidays'),
-        'ProfessionalService'      => __('Professional service', 'opening-hours-holidays'),
-        'LegalService'             => __('Legal service', 'opening-hours-holidays'),
-        'FinancialService'         => __('Financial service', 'opening-hours-holidays'),
-        'RealEstateAgent'          => __('Real estate agent', 'opening-hours-holidays'),
-        'SportsActivityLocation'   => __('Sports / fitness', 'opening-hours-holidays'),
-        'LodgingBusiness'          => __('Hotel / lodging', 'opening-hours-holidays'),
-        'Library'                  => __('Library', 'opening-hours-holidays'),
-        'GovernmentOffice'         => __('Government office', 'opening-hours-holidays'),
+        'LocalBusiness'            => __('Local business (generic)', 'localhours-business-hours-local-seo-schema'),
+        'Store'                    => __('Store / shop', 'localhours-business-hours-local-seo-schema'),
+        'Restaurant'               => __('Restaurant', 'localhours-business-hours-local-seo-schema'),
+        'CafeOrCoffeeShop'         => __('Café', 'localhours-business-hours-local-seo-schema'),
+        'Bakery'                   => __('Bakery', 'localhours-business-hours-local-seo-schema'),
+        'BarOrPub'                 => __('Bar / pub', 'localhours-business-hours-local-seo-schema'),
+        'FoodEstablishment'        => __('Food establishment (other)', 'localhours-business-hours-local-seo-schema'),
+        'HairSalon'                => __('Hair salon', 'localhours-business-hours-local-seo-schema'),
+        'BeautySalon'              => __('Beauty salon', 'localhours-business-hours-local-seo-schema'),
+        'HealthAndBeautyBusiness'  => __('Health & beauty business', 'localhours-business-hours-local-seo-schema'),
+        'MedicalBusiness'          => __('Medical practice', 'localhours-business-hours-local-seo-schema'),
+        'Dentist'                  => __('Dentist', 'localhours-business-hours-local-seo-schema'),
+        'Pharmacy'                 => __('Pharmacy', 'localhours-business-hours-local-seo-schema'),
+        'AutoRepair'               => __('Car repair / garage', 'localhours-business-hours-local-seo-schema'),
+        'HomeAndConstructionBusiness' => __('Trades & construction', 'localhours-business-hours-local-seo-schema'),
+        'ProfessionalService'      => __('Professional service', 'localhours-business-hours-local-seo-schema'),
+        'LegalService'             => __('Legal service', 'localhours-business-hours-local-seo-schema'),
+        'FinancialService'         => __('Financial service', 'localhours-business-hours-local-seo-schema'),
+        'RealEstateAgent'          => __('Real estate agent', 'localhours-business-hours-local-seo-schema'),
+        'SportsActivityLocation'   => __('Sports / fitness', 'localhours-business-hours-local-seo-schema'),
+        'LodgingBusiness'          => __('Hotel / lodging', 'localhours-business-hours-local-seo-schema'),
+        'Library'                  => __('Library', 'localhours-business-hours-local-seo-schema'),
+        'GovernmentOffice'         => __('Government office', 'localhours-business-hours-local-seo-schema'),
     ];
 }
 
@@ -71,7 +71,7 @@ function ohhol_render_schema_conflict_notice(): void {
             <?php
             printf(
                 /* translators: %s: plugin name(s), e.g. "Yoast Local SEO" */
-                esc_html__('%s is active and may already output LocalBusiness structured data. To avoid duplicate data for search engines, enable only one of them – or keep ours disabled and add your opening hours there.', 'opening-hours-holidays'),
+                esc_html__('%s is active and may already output LocalBusiness structured data. To avoid duplicate data for search engines, enable only one of them – or keep ours disabled and add your opening hours there.', 'localhours-business-hours-local-seo-schema'),
                 esc_html(implode(', ', $conflicts))
             );
             ?>

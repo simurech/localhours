@@ -1,5 +1,5 @@
 /**
- * Opening Hours & Holidays – settings page.
+ * LocalHours – settings page.
  */
 (function ($) {
     'use strict';

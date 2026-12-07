@@ -168,14 +168,14 @@ function ohhol_get_frontend_data(): array {
         'utc_offset' => (int) ($tz_now->getOffset() / 60),
         'soon'       => (int) $options['soon_minutes'],
         'i18n'       => [
-            'closesSoon' => __('Closes soon', 'opening-hours-holidays'),
-            'opensSoon'  => __('Opens soon', 'opening-hours-holidays'),
-            'closed'    => __('Closed', 'opening-hours-holidays'),
-            'openNow'   => __('Open now', 'opening-hours-holidays'),
-            'closedNow' => __('Currently closed', 'opening-hours-holidays'),
-            'today'     => __('Today', 'opening-hours-holidays'),
+            'closesSoon' => __('Closes soon', 'localhours-business-hours-local-seo-schema'),
+            'opensSoon'  => __('Opens soon', 'localhours-business-hours-local-seo-schema'),
+            'closed'    => __('Closed', 'localhours-business-hours-local-seo-schema'),
+            'openNow'   => __('Open now', 'localhours-business-hours-local-seo-schema'),
+            'closedNow' => __('Currently closed', 'localhours-business-hours-local-seo-schema'),
+            'today'     => __('Today', 'localhours-business-hours-local-seo-schema'),
             /* translators: prefix shown before the regular hours when a holiday exception applies */
-            'regular'   => __('Regular:', 'opening-hours-holidays'),
+            'regular'   => __('Regular:', 'localhours-business-hours-local-seo-schema'),
         ],
     ];
 }
@@ -275,7 +275,7 @@ function ohhol_shortcode_week($atts): string {
     <div class="ohhol-week">
         <?php echo ohhol_render_title((string) $atts['title'], ohhol_sanitize_title_tag($atts['title_tag'])); // phpcs:ignore WordPress.Security.EscapeOutput -- escaped in ohhol_render_title() ?>
         <table class="ohhol-week-table">
-            <caption class="screen-reader-text"><?php esc_html_e('Weekly opening hours', 'opening-hours-holidays'); ?></caption>
+            <caption class="screen-reader-text"><?php esc_html_e('Weekly opening hours', 'localhours-business-hours-local-seo-schema'); ?></caption>
             <tbody>
                 <?php foreach ($weekdays as $key => $label):
                     $day       = $hours[$key];
@@ -287,7 +287,7 @@ function ohhol_shortcode_week($atts): string {
                         <?php if ($formatted !== ''): ?>
                             <?php echo esc_html($formatted); ?>
                         <?php else: ?>
-                            <span class="ohhol-closed"><?php esc_html_e('Closed', 'opening-hours-holidays'); ?></span>
+                            <span class="ohhol-closed"><?php esc_html_e('Closed', 'localhours-business-hours-local-seo-schema'); ?></span>
                         <?php endif; ?>
                     </td>
                 </tr>
@@ -339,7 +339,7 @@ function ohhol_shortcode_today($atts): string {
         ?>
         <div class="ohhol-today">
             <span class="ohhol-today-day"><?php echo esc_html($day_label); ?>:</span>
-            <span class="ohhol-today-hours <?php echo $is_closed ? 'ohhol-closed' : ''; ?>"><?php echo $is_closed ? esc_html__('Closed', 'opening-hours-holidays') : esc_html($hours_text); ?></span>
+            <span class="ohhol-today-hours <?php echo $is_closed ? 'ohhol-closed' : ''; ?>"><?php echo $is_closed ? esc_html__('Closed', 'localhours-business-hours-local-seo-schema') : esc_html($hours_text); ?></span>
             <?php if ($note): ?>
                 <span class="ohhol-today-note">(<?php echo esc_html($note); ?>)</span>
             <?php endif; ?>
@@ -360,7 +360,7 @@ function ohhol_shortcode_today($atts): string {
         <div class="ohhol-today">
             <span class="ohhol-today-day"><?php echo esc_html($day_label); ?>:</span>
             <span class="ohhol-today-hours <?php echo $is_closed ? 'ohhol-closed' : ''; ?>">
-                <?php echo $is_closed ? esc_html__('Closed', 'opening-hours-holidays') : esc_html($hours_text); ?>
+                <?php echo $is_closed ? esc_html__('Closed', 'localhours-business-hours-local-seo-schema') : esc_html($hours_text); ?>
             </span>
             <?php if ($note): ?>
                 <span class="ohhol-today-note">(<?php echo esc_html($note); ?>)</span>
@@ -414,7 +414,7 @@ function ohhol_shortcode_holidays($atts): string {
     ohhol_enqueue_assets();
 
     /* translators: date format for holiday entries, see https://www.php.net/manual/datetime.format.php */
-    $date_format = _x('l, F j, Y', 'holiday date format', 'opening-hours-holidays');
+    $date_format = _x('l, F j, Y', 'holiday date format', 'localhours-business-hours-local-seo-schema');
     $preview     = ohhol_is_editor_preview();
     $days_limit  = ohhol_add_days($today, (int) $atts['days']);
     $shown       = 0;
@@ -427,7 +427,7 @@ function ohhol_shortcode_holidays($atts): string {
          data-limit="<?php echo (int) $atts['limit']; ?>">
         <?php echo ohhol_render_title((string) $atts['title'], ohhol_sanitize_title_tag($atts['title_tag'])); // phpcs:ignore WordPress.Security.EscapeOutput -- escaped in ohhol_render_title() ?>
         <table class="ohhol-holidays-list">
-            <caption class="screen-reader-text"><?php esc_html_e('Upcoming holidays and exceptions', 'opening-hours-holidays'); ?></caption>
+            <caption class="screen-reader-text"><?php esc_html_e('Upcoming holidays and exceptions', 'localhours-business-hours-local-seo-schema'); ?></caption>
             <tbody>
                 <?php foreach ($upcoming as $occ):
                     $entry     = $occ['entry'];
@@ -450,7 +450,7 @@ function ohhol_shortcode_holidays($atts): string {
                         <?php if ($formatted !== ''): ?>
                             <?php echo esc_html($formatted); ?>
                         <?php else: ?>
-                            <span class="ohhol-closed"><?php esc_html_e('Closed', 'opening-hours-holidays'); ?></span>
+                            <span class="ohhol-closed"><?php esc_html_e('Closed', 'localhours-business-hours-local-seo-schema'); ?></span>
                         <?php endif; ?>
                         <?php if ($entry['note']): ?>
                             <span class="ohhol-holiday-note">(<?php echo esc_html($entry['note']); ?>)</span>
@@ -540,7 +540,7 @@ function ohhol_shortcode_compact($atts): string {
                     <?php if ($formatted !== ''): ?>
                         <?php echo esc_html($formatted); ?>
                     <?php else: ?>
-                        <span class="ohhol-closed"><?php esc_html_e('Closed', 'opening-hours-holidays'); ?></span>
+                        <span class="ohhol-closed"><?php esc_html_e('Closed', 'localhours-business-hours-local-seo-schema'); ?></span>
                     <?php endif; ?>
                 </span>
             </li>
@@ -568,13 +568,13 @@ function ohhol_render_status_preview(): string {
     if ($status['open']) {
         $class = 'ohhol-open';
         $text  = ($soon > 0 && $status['closes_in'] !== null && $status['closes_in'] <= $soon)
-            ? __('Closes soon', 'opening-hours-holidays')
-            : __('Open now', 'opening-hours-holidays');
+            ? __('Closes soon', 'localhours-business-hours-local-seo-schema')
+            : __('Open now', 'localhours-business-hours-local-seo-schema');
     } else {
         $class = 'ohhol-shut';
         $text  = ($soon > 0 && $status['opens_in'] !== null && $status['opens_in'] <= $soon)
-            ? __('Opens soon', 'opening-hours-holidays')
-            : __('Currently closed', 'opening-hours-holidays');
+            ? __('Opens soon', 'localhours-business-hours-local-seo-schema')
+            : __('Currently closed', 'localhours-business-hours-local-seo-schema');
     }
     return sprintf('<span class="ohhol-status %s">%s</span>', esc_attr($class), esc_html($text));
 }

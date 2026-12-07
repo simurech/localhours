@@ -1,8 +1,8 @@
-# Opening Hours & Holidays
+# LocalHours – Business Hours & Local SEO Schema
 
 **Öffnungszeiten und Feiertags-Ausnahmen verwalten und per Shortcode anzeigen — inklusive schema.org-Daten fürs lokale SEO.**
 
-[![Release](https://img.shields.io/github/v/release/simurech/opening-hours-holidays?label=stable)](https://github.com/simurech/opening-hours-holidays/releases)
+[![Release](https://img.shields.io/github/v/release/simurech/localhours-business-hours-local-seo-schema?label=stable)](https://github.com/simurech/localhours-business-hours-local-seo-schema/releases)
 [![WordPress](https://img.shields.io/badge/WordPress-6.6%2B-21759b.svg)](https://wordpress.org/)
 [![PHP](https://img.shields.io/badge/PHP-7.4%2B-8892be.svg)](https://php.net/)
 [![Lizenz](https://img.shields.io/badge/Lizenz-GPL--2.0--or--later-green.svg)](https://www.gnu.org/licenses/gpl-2.0.html)
@@ -11,7 +11,7 @@
 
 **→ Plugin auf WordPress.org (in Vorbereitung)** — Einreichung ist vorbereitet, aber noch nicht freigegeben.
 
-Ehemals bekannt als „Öffnungszeiten Plugin" — Einstellungen aus Version 1.x werden automatisch migriert, die alten deutschen Shortcodes funktionieren als Aliase weiter.
+Ehemals „Opening Hours & Holidays" (bis 2.1.1) bzw. „Öffnungszeiten Plugin" (1.x) — Einstellungen, Shortcodes und Block bleiben beim Umstieg erhalten; Einstellungen aus Version 1.x werden automatisch migriert, die alten deutschen Shortcodes funktionieren als Aliase weiter.
 
 ---
 

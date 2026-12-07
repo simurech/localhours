@@ -1,5 +1,5 @@
 /**
- * Opening Hours & Holidays – frontend.
+ * LocalHours – frontend.
  *
  * Everything that depends on the current date/time is rendered here so that
  * full-page caching never shows stale information. The output is refreshed

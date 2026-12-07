@@ -2,13 +2,13 @@
     "$schema": "https://schemas.wp.org/trunk/block.json",
     "apiVersion": 3,
     "name": "ohhol/opening-hours",
-    "version": "2.1.1",
+    "version": "2.2.0",
     "title": "Opening Hours",
     "category": "widgets",
     "icon": "clock",
     "description": "Show your opening hours, today's hours, upcoming holidays or a compact list with live status.",
     "keywords": ["hours", "business hours", "holidays", "open", "schedule"],
-    "textdomain": "opening-hours-holidays",
+    "textdomain": "localhours-business-hours-local-seo-schema",
     "attributes": {
         "view": {
             "type": "string",

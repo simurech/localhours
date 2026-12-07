@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1544 500" width="1544" height="500">
+  <defs>
+    <radialGradient id="glow" cx="0.85" cy="0.9" r="0.7">
+      <stop offset="0" stop-color="#12b886" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#12b886" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#000" flood-opacity="0.35"/></filter>
+  </defs>
+  <rect width="1544" height="500" fill="#1f2328"/>
+  <rect width="1544" height="500" fill="url(#glow)"/>
+  <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+    <!-- logo mark -->
+    <g transform="translate(100,72) scale(0.34)">
+      <rect width="256" height="256" rx="56" fill="#12b886"/>
+      <path d="M128 36c-42 0-74 31-74 72 0 52 74 116 74 116s74-64 74-116c0-41-32-72-74-72z" fill="#fff"/>
+      <circle cx="128" cy="106" r="46" fill="#0b7a5c"/><circle cx="128" cy="106" r="38" fill="#fff"/>
+      <path d="M128 82v26l18 12" fill="none" stroke="#0b7a5c" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="206" y="126" font-size="30" font-weight="700" letter-spacing="3" fill="#20c997">FOR LOCAL BUSINESSES</text>
+    <text x="96" y="285" font-size="124" font-weight="700" fill="#fff">LocalHours</text>
+    <text x="100" y="360" font-size="38" fill="#ced4da">Business hours, holidays &amp; local SEO schema</text>
+    <text x="100" y="412" font-size="30" fill="#adb5bd">Cache-safe · structured data · no upsell</text>
+    <!-- cards -->
+    <g transform="rotate(-3 1230 120)" filter="url(#sh)">
+      <rect x="1020" y="70" width="430" height="120" rx="16" fill="#343a40"/>
+      <text x="1050" y="122" font-size="28" font-weight="700" fill="#f1f3f5">Mon – Fri</text>
+      <text x="1050" y="162" font-size="28" font-weight="700" fill="#f1f3f5">Saturday</text>
+      <text x="1420" y="122" font-size="28" fill="#adb5bd" text-anchor="end">9:00 – 18:00</text>
+      <text x="1420" y="162" font-size="28" fill="#adb5bd" text-anchor="end">9:00 – 14:00</text>
+    </g>
+    <g transform="rotate(2 1180 265)" filter="url(#sh)">
+      <rect x="960" y="215" width="440" height="104" rx="16" fill="#1c7ed6"/>
+      <text x="995" y="262" font-size="22" fill="#d0ebff" font-family="Menlo, monospace">"@type": "LocalBusiness"</text>
+      <text x="995" y="298" font-size="22" fill="#fff" font-family="Menlo, monospace">"openingHoursSpecification"</text>
+    </g>
+    <g transform="rotate(-2 1250 400)" filter="url(#sh)">
+      <rect x="1070" y="350" width="360" height="100" rx="16" fill="#12b886"/>
+      <circle cx="1118" cy="400" r="11" fill="#fff"/>
+      <text x="1145" y="412" font-size="36" font-weight="700" fill="#fff">Open now</text>
+    </g>
+  </g>
+</svg>

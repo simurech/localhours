@@ -1,6 +1,6 @@
 {
-    "name": "pulacha-labs/opening-hours-holidays",
-    "description": "Development tooling for the Opening Hours & Holidays WordPress plugin.",
+    "name": "pulacha-labs/localhours",
+    "description": "Development tooling for the LocalHours WordPress plugin.",
     "type": "wordpress-plugin",
     "license": "GPL-2.0-or-later",
     "require-dev": {

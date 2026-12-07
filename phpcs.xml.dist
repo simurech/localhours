@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<ruleset name="Opening Hours &amp; Holidays">
+<ruleset name="LocalHours">
     <description>Sicherheit, i18n und PHP-Kompatibilität. Der Formatierungsstil folgt bewusst nicht WPCS.</description>
 
     <file>.</file>
@@ -22,7 +22,7 @@
     <rule ref="WordPress.WP.I18n">
         <properties>
             <property name="text_domain" type="array">
-                <element value="opening-hours-holidays"/>
+                <element value="localhours-business-hours-local-seo-schema"/>
             </property>
         </properties>
     </rule>

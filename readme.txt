@@ -1,10 +1,10 @@
-=== Opening Hours & Holidays ===
+=== LocalHours – Business Hours & Local SEO Schema ===
 Contributors: simon61
-Tags: opening hours, business hours, holidays, local seo, block
+Tags: opening hours, business hours, local seo, schema, holidays
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.1.1
+Stable tag: 2.2.0
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -12,7 +12,7 @@ Manage regular opening hours and holiday exceptions, display them via shortcodes
 
 == Description ==
 
-Copying opening hours into your theme's footer, then updating them by hand every holiday season, gets tedious fast. Opening Hours & Holidays lets you manage your business hours in one place and display them anywhere on your site — with correct time zone handling, cache compatibility, and optional schema.org structured data for local search visibility.
+Copying opening hours into your theme's footer, then updating them by hand every holiday season, gets tedious fast. LocalHours lets you manage your business hours in one place and display them anywhere on your site — with correct time zone handling, cache compatibility, and optional schema.org structured data for local search visibility.
 
 **Features**
 
@@ -101,6 +101,10 @@ No, this plugin is free and self-contained. There are no paid upgrades or premiu
 
 == Changelog ==
 
+= 2.2.0 =
+* Changed: Renamed to "LocalHours – Business Hours & Local SEO Schema" (formerly "Opening Hours & Holidays"); new slug and text domain `localhours-business-hours-local-seo-schema`. Settings, shortcodes and the block are unchanged.
+* Changed: New icon and banner.
+
 = 2.1.1 =
 * Changed: Tested with WordPress 7.2.
 
@@ -161,8 +165,8 @@ No, this plugin is free and self-contained. There are no paid upgrades or premiu
 
 == Upgrade Notice ==
 
-= 2.1.1 =
-Compatibility with WordPress 7.2 confirmed. No functional changes.
+= 2.2.0 =
+New name and plugin folder. Settings, shortcodes and the block keep working; if you used the plugin under its old folder name, deactivate it and activate the new one.
 
 = 2.1.0 =
 New block, holiday date ranges and yearly entries, CSV import/export, conditional content and richer schema.org data. Existing settings and shortcodes keep working.

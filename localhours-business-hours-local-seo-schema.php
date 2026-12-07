@@ -1,16 +1,16 @@
 <?php
 /**
- * Plugin Name:       Opening Hours & Holidays
- * Plugin URI:        https://pulacha-labs.ch/plugins/opening-hours/
+ * Plugin Name:       LocalHours – Business Hours & Local SEO Schema
+ * Plugin URI:        https://pulacha-labs.ch/plugins/localhours/
  * Description:       Manage regular opening hours and holiday exceptions, display them via shortcodes and add schema.org structured data for local SEO.
- * Version:           2.1.1
+ * Version:           2.2.0
  * Requires at least: 6.6
  * Requires PHP:      7.4
  * Author:            Pulacha Labs
  * Author URI:        https://pulacha-labs.ch/
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
- * Text Domain:       opening-hours-holidays
+ * Text Domain:       localhours-business-hours-local-seo-schema
  * Domain Path:       /languages
  */
 
@@ -18,7 +18,7 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
-define('OHHOL_VERSION', '2.1.1');
+define('OHHOL_VERSION', '2.2.0');
 define('OHHOL_PATH', plugin_dir_path(__FILE__));
 define('OHHOL_URL', plugin_dir_url(__FILE__));
 
@@ -40,14 +40,14 @@ function ohhol_admin_assets($hook): void {
     wp_enqueue_style('ohhol-admin', OHHOL_URL . 'admin/admin.css', [], OHHOL_VERSION);
     wp_enqueue_script('ohhol-admin', OHHOL_URL . 'admin/admin.js', ['jquery'], OHHOL_VERSION, true);
     wp_localize_script('ohhol-admin', 'ohholAdmin', [
-        'statusClosed'    => __('Closed', 'opening-hours-holidays'),
-        'statusModified'  => __('Modified hours', 'opening-hours-holidays'),
-        'notePlaceholder' => __('e.g. Public holiday', 'opening-hours-holidays'),
-        'removeLabel'     => __('Remove entry', 'opening-hours-holidays'),
-        'nextDay'         => __('Ends on the following day', 'opening-hours-holidays'),
-        'fromLabel'       => __('From', 'opening-hours-holidays'),
-        'toLabel'         => __('To (optional)', 'opening-hours-holidays'),
-        'yearlyLabel'     => __('Every year', 'opening-hours-holidays'),
+        'statusClosed'    => __('Closed', 'localhours-business-hours-local-seo-schema'),
+        'statusModified'  => __('Modified hours', 'localhours-business-hours-local-seo-schema'),
+        'notePlaceholder' => __('e.g. Public holiday', 'localhours-business-hours-local-seo-schema'),
+        'removeLabel'     => __('Remove entry', 'localhours-business-hours-local-seo-schema'),
+        'nextDay'         => __('Ends on the following day', 'localhours-business-hours-local-seo-schema'),
+        'fromLabel'       => __('From', 'localhours-business-hours-local-seo-schema'),
+        'toLabel'         => __('To (optional)', 'localhours-business-hours-local-seo-schema'),
+        'yearlyLabel'     => __('Every year', 'localhours-business-hours-local-seo-schema'),
     ]);
 }
 add_action('admin_enqueue_scripts', 'ohhol_admin_assets');

@@ -19,13 +19,13 @@
             const controls = [
                 el(SelectControl, {
                     key: 'view',
-                    label: __('View', 'opening-hours-holidays'),
+                    label: __('View', 'localhours-business-hours-local-seo-schema'),
                     value: a.view,
                     options: [
-                        { value: 'week', label: __('Weekly overview', 'opening-hours-holidays') },
-                        { value: 'today', label: __('Today', 'opening-hours-holidays') },
-                        { value: 'holidays', label: __('Holidays & exceptions', 'opening-hours-holidays') },
-                        { value: 'compact', label: __('Compact overview (footer/sidebar)', 'opening-hours-holidays') }
+                        { value: 'week', label: __('Weekly overview', 'localhours-business-hours-local-seo-schema') },
+                        { value: 'today', label: __('Today', 'localhours-business-hours-local-seo-schema') },
+                        { value: 'holidays', label: __('Holidays & exceptions', 'localhours-business-hours-local-seo-schema') },
+                        { value: 'compact', label: __('Compact overview (footer/sidebar)', 'localhours-business-hours-local-seo-schema') }
                     ],
                     onChange: function (view) { setAttributes({ view: view }); },
                     __nextHasNoMarginBottom: true
@@ -36,14 +36,14 @@
                 controls.push(
                     el(TextControl, {
                         key: 'title',
-                        label: __('Title', 'opening-hours-holidays'),
+                        label: __('Title', 'localhours-business-hours-local-seo-schema'),
                         value: a.title,
                         onChange: function (title) { setAttributes({ title: title }); },
                         __nextHasNoMarginBottom: true
                     }),
                     el(SelectControl, {
                         key: 'titleTag',
-                        label: __('Title level', 'opening-hours-holidays'),
+                        label: __('Title level', 'localhours-business-hours-local-seo-schema'),
                         value: a.titleTag,
                         options: ['h2', 'h3', 'h4', 'h5', 'h6'].map(function (t) { return { value: t, label: t.toUpperCase() }; }),
                         onChange: function (titleTag) { setAttributes({ titleTag: titleTag }); },
@@ -55,7 +55,7 @@
             if (a.view === 'compact' || a.view === 'today') {
                 controls.push(el(ToggleControl, {
                     key: 'showStatus',
-                    label: __('Show "Open now" status', 'opening-hours-holidays'),
+                    label: __('Show "Open now" status', 'localhours-business-hours-local-seo-schema'),
                     checked: !!a.showStatus,
                     onChange: function (showStatus) { setAttributes({ showStatus: showStatus }); },
                     __nextHasNoMarginBottom: true
@@ -66,7 +66,7 @@
                 controls.push(
                     el(RangeControl, {
                         key: 'days',
-                        label: __('Days ahead', 'opening-hours-holidays'),
+                        label: __('Days ahead', 'localhours-business-hours-local-seo-schema'),
                         value: a.days,
                         min: 1,
                         max: 365,
@@ -75,7 +75,7 @@
                     }),
                     el(RangeControl, {
                         key: 'limit',
-                        label: __('Maximum number of entries (0 = all)', 'opening-hours-holidays'),
+                        label: __('Maximum number of entries (0 = all)', 'localhours-business-hours-local-seo-schema'),
                         value: a.limit,
                         min: 0,
                         max: 20,
@@ -87,7 +87,7 @@
 
             return el(Fragment, null,
                 el(InspectorControls, null,
-                    el(PanelBody, { title: __('Settings', 'opening-hours-holidays') }, controls)
+                    el(PanelBody, { title: __('Settings', 'localhours-business-hours-local-seo-schema') }, controls)
                 ),
                 el('div', blockProps,
                     el(Disabled, null,
@@ -98,7 +98,7 @@
                             skipBlockSupportAttributes: true,
                             EmptyResponsePlaceholder: function () {
                                 return el('p', { className: 'ohhol-block-empty' },
-                                    __('No upcoming holidays or exceptions.', 'opening-hours-holidays'));
+                                    __('No upcoming holidays or exceptions.', 'localhours-business-hours-local-seo-schema'));
                             }
                         })
                     )
