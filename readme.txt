@@ -4,7 +4,7 @@ Tags: opening hours, business hours, holidays, local seo, block
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.1.0
+Stable tag: 2.1.1
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -101,6 +101,9 @@ No, this plugin is free and self-contained. There are no paid upgrades or premiu
 
 == Changelog ==
 
+= 2.1.1 =
+* Changed: Tested with WordPress 7.2.
+
 = 2.1.0 =
 * New: "Opening Hours" block for the block editor (all four views, live preview)
 * New: holidays and exceptions as date ranges (e.g. company holidays) and as yearly recurring entries
@@ -157,6 +160,9 @@ No, this plugin is free and self-contained. There are no paid upgrades or premiu
 * Today marker and status badge rendered via JavaScript (caching-compatible), business time zone used instead of the visitor's local time
 
 == Upgrade Notice ==
+
+= 2.1.1 =
+Compatibility with WordPress 7.2 confirmed. No functional changes.
 
 = 2.1.0 =
 New block, holiday date ranges and yearly entries, CSV import/export, conditional content and richer schema.org data. Existing settings and shortcodes keep working.

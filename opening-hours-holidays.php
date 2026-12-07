@@ -3,7 +3,7 @@
  * Plugin Name:       Opening Hours & Holidays
  * Plugin URI:        https://pulacha-labs.ch/plugins/opening-hours/
  * Description:       Manage regular opening hours and holiday exceptions, display them via shortcodes and add schema.org structured data for local SEO.
- * Version:           2.1.0
+ * Version:           2.1.1
  * Requires at least: 6.6
  * Requires PHP:      7.4
  * Author:            Pulacha Labs
@@ -18,7 +18,7 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
-define('OHHOL_VERSION', '2.1.0');
+define('OHHOL_VERSION', '2.1.1');
 define('OHHOL_PATH', plugin_dir_path(__FILE__));
 define('OHHOL_URL', plugin_dir_url(__FILE__));
 
