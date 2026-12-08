@@ -19,7 +19,7 @@ Copying opening hours into your theme's footer, then updating them by hand every
 * Regular opening hours per weekday, with up to two time windows per day (e.g. morning and afternoon) — also past midnight
 * Holiday exceptions: closed days or modified hours for single dates or **date ranges** (e.g. company holidays), optionally **repeating every year**
 * **CSV import & export** for holidays — import a list of public holidays from a spreadsheet in seconds (template included)
-* **"Opening Hours" block** for the block editor with live preview, plus five shortcodes
+* **"Opening Hours" block** for the block editor with live preview, plus six shortcodes
 * "Open now / Currently closed" badge with **"Opens soon / Closes soon"** hint, updated live without reloading
 * **Conditional content**: show text or buttons only while you are open or closed
 * Compatible with full-page caching (LiteSpeed Cache, WP Rocket and others) — the current day, badge and holiday filtering are applied in the browser

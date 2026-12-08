@@ -1,13 +1,13 @@
 <?php
 /**
  * Plugin Name:       LocalHours – Business Hours & Local SEO Schema
- * Plugin URI:        https://pulacha-labs.ch/plugins/localhours/
+ * Plugin URI:        https://pulacha-labs.ch/en/plugins/localhours/
  * Description:       Manage regular opening hours and holiday exceptions, display them via shortcodes and add schema.org structured data for local SEO.
  * Version:           2.2.0
  * Requires at least: 6.6
  * Requires PHP:      7.4
  * Author:            Pulacha Labs
- * Author URI:        https://pulacha-labs.ch/
+ * Author URI:        https://pulacha-labs.ch/en/
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       localhours-business-hours-local-seo-schema
